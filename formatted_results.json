@@ -1,0 +1,818 @@
+[
+  {
+    "chunk_1": {
+      "personal_info": {
+        "name": "นาย ร้อยเอก ธรรมนัส พรหมเผ่า",
+        "position": "รัฐมนตรีช่วยว่าการกระทรวงเกษตรและสหกรณ์",
+        "ministry": "กระทรวงเกษตรและสหกรณ์",
+        "date": "08/09/2564"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_2": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_3": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_4": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_5": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_6": {
+      "personal_info": {
+        "name": "ร้อยเอก ธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_7": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ที่ปรึกษา",
+        "ministry": "สำนักเลขาธิการนายกรัฐมนตรี",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_8": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_9": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "606,657,059.36",
+        "total_liabilities": "166,016,424.00"
+      }
+    }
+  },
+  {
+    "chunk_10": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "55,022,431.63",
+        "total_liabilities": "11,575,486.00"
+      }
+    }
+  },
+  {
+    "chunk_11": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_12": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_13": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_14": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_15": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_16": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_17": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "22 ก.ย.2564"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_18": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_19": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "123,105,105.00",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_20": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_21": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "123,103,105.00",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_22": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_23": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "4 ม.ค.2562"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_24": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_25": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_26": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนูญ พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_27": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_28": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_29": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_30": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_31": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "16,589,999.14",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_32": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "41,348,049.00",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_33": {
+      "personal_info": {
+        "name": "ร้อยเอก ธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_34": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_35": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_36": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "147,120,000.00",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_37": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_38": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_39": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "5,330,100.00 บาท",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_40": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_41": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_42": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "728,462,073.00",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_43": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_44": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_45": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_46": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "145,433,890.00"
+      }
+    }
+  },
+  {
+    "chunk_47": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_48": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_49": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_50": {
+      "personal_info": {
+        "name": "ไม่ระบุ",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  },
+  {
+    "chunk_51": {
+      "personal_info": {
+        "name": "ร้อยเอกธรรมนัส พรหมเผ่า",
+        "position": "ไม่ระบุ",
+        "ministry": "ไม่ระบุ",
+        "date": "ไม่ระบุ"
+      },
+      "financial_summary": {
+        "total_income": "ไม่ระบุ",
+        "total_expenses": "ไม่ระบุ",
+        "total_assets": "ไม่ระบุ",
+        "total_liabilities": "ไม่ระบุ"
+      }
+    }
+  }
+]

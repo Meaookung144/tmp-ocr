@@ -1,0 +1,25 @@
+{
+  "personal_info": {
+    "name": "ชื่อ-นามสกุล",
+    "title_rank": "ยศ",
+    "position": "ตำแหน่ง", 
+    "ministry": "กระทรวง",
+    "date_submitted": "วันที่ยื่น",
+    "date_departure": "วันที่พ้นจากตำแหน่ง"
+  },
+  "financial_summary": {
+    "total_income": "รวมรายได้ (บาท)",
+    "total_expenses": "รวมรายจ่าย (บาท)",
+    "total_assets": "รวมทรัพย์สิน (บาท)", 
+    "total_liabilities": "รวมหนี้สิน (บาท)"
+  },
+  "document_info": {
+    "document_type": "ประเภทเอกสาร",
+    "page_number": "หน้าที่",
+    "classification": "ชั้นความลับ"
+  },
+  "office_info": {
+    "office_name": "สำนักงาน",
+    "report_type": "ประเภทรายงาน"
+  }
+}
